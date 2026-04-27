@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 🛑 SECURITY: Never commit environment variables!
+.env
+
+# 🗄️ VECTOR DATABASE: Do not commit heavy vector binaries
+chroma_db/
+
+# 📄 DATA: Do not commit raw PDFs or generated markdowns
+data/
+pdf_data/
+markdowns/
+
+# Optional: IDE and OS specific files
+.idea/
+.vscode/
+.DS_Store
