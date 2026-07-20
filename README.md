@@ -1,4 +1,4 @@
-# Structure-Aware Document Understanding with Agentic RAG for Indian Public Financial Filings
+# Agentic Multimodal RAG Chatbot | Indian Corporate Filings
 
 An end-to-end intelligent RAG (Retrieval-Augmented Generation) system purpose-built for Indian public company financial filings. The pipeline converts raw PDFs into structured Markdown, semantically chunks and indexes them, and answers user queries through an agentic orchestrator that routes between qualitative retrieval, deterministic math computation, and narrative generation.
 
